@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💼 JobPortal
+# 💼 JobGrids AI-JobPortal
 ### Your next opportunity starts here.
 
 **An AI-powered job portal connecting talented candidates with the right opportunities and helping employers find the right people.**
