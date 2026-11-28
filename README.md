@@ -26,7 +26,7 @@
 
 ## 🌟 Overview
 
-**JobPortal** is a web-based recruitment platform designed to make the job-search and hiring process more accessible, organized, and intelligent.
+**JobGrids AI-JobPortal** is a web-based recruitment platform designed to make the job-search and hiring process more accessible, organized, and intelligent.
 
 It brings three key user roles into one platform:
 
@@ -417,7 +417,7 @@ If you find this project interesting, consider giving the repository a ⭐ on Gi
 
 <div align="center">
 
-### 💼 JobPortal
+### 💼 JobGrids AI-JobPortal
 *Discover. Apply. Connect. Grow.*
 
 </div>
